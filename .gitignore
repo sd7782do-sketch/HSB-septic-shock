@@ -1,0 +1,11 @@
+# Never commit patient-level data (PhysioNet data use agreements)
+*.csv
+*.csv.gz
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.rds
+*.RData
+.Rhistory
+.Renviron
+hsb_repository_output/
