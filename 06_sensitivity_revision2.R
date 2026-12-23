@@ -1,6 +1,6 @@
 # Supplementary Table S6 and the HSB vs components comparison in external validation.
 # Run 05_infection_timing.R first.
-source(file.path("R", "functions.R"), local = TRUE); set.seed(SEED)
+source("functions.R", local = TRUE); set.seed(SEED)
 
 # ---- HSB vs components in eICU-CRD, MIMIC-IV coefficients held fixed -------------------
 M <- read_cohort("mimic", 6); E <- read_cohort("eicu", 6); y <- E$death

@@ -1,5 +1,5 @@
 # Supplementary Tables S1 (candidate formulations) and S3 (sensitivity analyses) at the 6-hour landmark.
-source(file.path("R", "functions.R"), local = TRUE); set.seed(SEED)
+source("functions.R", local = TRUE); set.seed(SEED)
 
 # ---- Table S3 -----------------------------------------------------------------
 refs <- c("Base" = "", "Severity score" = "+ severity", "Components, linear" = COMP_LIN,

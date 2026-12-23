@@ -1,6 +1,6 @@
 # Hours from t0 (start of norepinephrine) at which the criterion for suspected infection was met.
 # Reads the source tables with DuckDB. Output: infection_time_<db>.csv (patient level: do NOT share).
-source(file.path("R", "functions.R"), local = TRUE); library(DBI); library(duckdb)
+source("functions.R", local = TRUE); library(DBI); library(duckdb)
 all_csv <- list.files(DATA_DIR, "\\.csv(\\.gz)?$", recursive = TRUE, full.names = TRUE)
 source_csv <- function(name, eicu = FALSE) {
   x <- all_csv[grepl(paste0("/", name, "\\.csv(\\.gz)?$"), all_csv, ignore.case = TRUE)]

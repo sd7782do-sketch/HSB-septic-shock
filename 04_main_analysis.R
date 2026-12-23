@@ -1,5 +1,5 @@
 # Tables 2-4 and Supplementary Table S4 from the derived cohort tables.
-source(file.path("R", "functions.R"), local = TRUE); set.seed(SEED)
+source("functions.R", local = TRUE); set.seed(SEED)
 
 # ---- Table 3 (6 h) and Table S4 (12 and 24 h): discrimination ----------------------
 models <- c("Base" = "", "Base + HSB" = "+ log_hsb",
